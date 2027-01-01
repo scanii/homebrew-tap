@@ -5,21 +5,21 @@
 class ScaniiCli < Formula
   desc "Scanii CLI — interact with the Scanii API and run a local mock server for integration testing"
   homepage "https://www.scanii.com"
-  version "1.16.0"
+  version "1.16.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.0/scanii-cli-1.16.0-darwin-amd64.tar.gz"
-      sha256 "45b4340d323210312246d2889a1417685037c9af76b0ca943c114f7e5850b6cc"
+      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.1/scanii-cli-1.16.1-darwin-amd64.tar.gz"
+      sha256 "acb1871650a1c5d48fb31fee9e165757ac7d7161f78b310fa5e2d968c2b30ae0"
 
       define_method(:install) do
         bin.install "sc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.0/scanii-cli-1.16.0-darwin-arm64.tar.gz"
-      sha256 "1bfe9e2e19d8b6817d208579222d3990351d7b3368559496046636178033ec2e"
+      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.1/scanii-cli-1.16.1-darwin-arm64.tar.gz"
+      sha256 "189c65afb579f0c6fac962c4815fed0719db7c10fd0e8855ecc5bc56bfa352e9"
 
       define_method(:install) do
         bin.install "sc"
@@ -29,15 +29,15 @@ class ScaniiCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.0/scanii-cli-1.16.0-linux-amd64.tar.gz"
-      sha256 "8aa9bbb0d93d29ec782a801371a72fca4065a27071fadbdd43f7e04864b32620"
+      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.1/scanii-cli-1.16.1-linux-amd64.tar.gz"
+      sha256 "ce3383ebb0836c88920861173141451a9b9dcd5e253021bb971b73c2270c075e"
       define_method(:install) do
         bin.install "sc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.0/scanii-cli-1.16.0-linux-arm64.tar.gz"
-      sha256 "61d4318ab2331f693d71c86df9fa98c7d213295fc610708c5483dc9522d89b86"
+      url "https://github.com/scanii/scanii-cli/releases/download/v1.16.1/scanii-cli-1.16.1-linux-arm64.tar.gz"
+      sha256 "845dd1b81e53d33e3eef8d82061ff72d8c6d285089afe1e448110223d3f88a15"
       define_method(:install) do
         bin.install "sc"
       end
